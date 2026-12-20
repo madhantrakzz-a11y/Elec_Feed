@@ -1,0 +1,10 @@
+{
+  "topics": ["Python", "AI and machine learning", "game development"],
+  "keywords": ["python", "ai", "machine learning", "game", "unity", "godot", "course", "tutorial"],
+  "max_items": 8,
+  "feeds": [
+    {"name": "freeCodeCamp", "url": "https://www.freecodecamp.org/news/rss/"},
+    {"name": "Real Python", "url": "https://realpython.com/atom.xml"},
+    {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml"}
+  ]
+}
